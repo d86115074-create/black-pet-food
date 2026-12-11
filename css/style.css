@@ -1,0 +1,37 @@
+:root{--preto:#171717;--amarelo:#ffc928;--cinza:#f4f4f4}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;color:var(--preto);background:#fff}
+.topo{background:var(--preto);color:white;padding:18px 7%;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.logo{font-size:22px;font-weight:bold;color:var(--amarelo);text-decoration:none}
+nav{display:flex;gap:22px}nav a,.carrinho{color:white;text-decoration:none;font-weight:bold}
+nav a:hover{color:var(--amarelo)}.carrinho span{background:var(--amarelo);color:#111;border-radius:20px;padding:3px 8px}
+.banner{background:linear-gradient(120deg,#202020,#444);color:white;padding:65px 8%;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:35px}
+.banner h1{font-size:clamp(34px,5vw,58px);margin:14px 0}.banner p{font-size:18px;line-height:1.6;color:#eee}
+.banner img{width:100%;height:290px;object-fit:cover;border-radius:18px}.etiqueta{color:var(--amarelo);font-weight:bold;letter-spacing:2px}
+.botao,button{display:inline-block;background:var(--amarelo);color:#171717;border:0;padding:12px 20px;border-radius:8px;font-weight:bold;text-decoration:none;cursor:pointer}
+.secao{padding:45px 7%;min-height:60vh}.secao h1,.secao h2{text-align:center}.grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:22px;margin-top:25px}
+.card{border:1px solid #e5e5e5;border-radius:14px;padding:16px;text-align:center;box-shadow:0 4px 14px #0000000d}
+.card img{width:100%;height:220px;object-fit:contain}.card h3{min-height:44px}.preco{font-size:21px;font-weight:bold;color:#a56b00}
+.card a{color:#222;text-decoration:none}.card button{width:100%;margin-top:8px}
+.busca{display:block;width:min(500px,100%);margin:20px auto;padding:13px;border:1px solid #ccc;border-radius:8px;font-size:16px}
+.sobre{background:var(--cinza);padding:35px 10%;text-align:center;line-height:1.7}
+.detalhe{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center;margin-top:25px}.detalhe img{width:100%;height:390px;object-fit:contain}.detalhe h1{text-align:left}
+footer{text-align:center;background:var(--preto);color:white;padding:25px}
+@media(max-width:650px){.banner,.detalhe{grid-template-columns:1fr}.banner{padding:40px 7%}.banner img{height:220px}.topo{justify-content:center}nav{order:3;width:100%;justify-content:center}}
+
+/* Seção de adoção */
+.adocao{padding:55px 7% 65px;background:#fffaf0}
+.adocao-intro{text-align:center;max-width:720px;margin:0 auto 30px}
+.adocao-intro h2{font-size:clamp(27px,4vw,38px);margin:12px 0;color:#171717}
+.adocao-intro p{color:#555;line-height:1.7;margin:0}
+.grade-adocao{grid-template-columns:repeat(auto-fit,minmax(230px,1fr));max-width:1120px;margin:0 auto;align-items:stretch}
+.pet-card{position:relative;background:#fff;border:1px solid #eadfca;border-radius:16px;overflow:hidden;box-shadow:0 5px 18px #00000012;display:flex;flex-direction:column}
+.pet-card>img,.foto-pet img{display:block;width:100%;height:290px;object-fit:cover;object-position:center 35%}
+.foto-pet{position:relative}
+.pet-info{padding:18px;display:flex;flex:1;flex-direction:column;align-items:flex-start}
+.pet-info h3{margin:0 0 8px;font-size:20px}
+.pet-info p{margin:0 0 16px;color:#555;line-height:1.55}
+.status{margin-top:auto;display:inline-block;padding:7px 11px;border-radius:20px;font-size:12px;font-weight:bold}
+.disponivel{background:#e6f5e8;color:#216b31}
+.adotado{background:#eee;color:#555}
+.selo-adotado{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:#1119;color:#fff;font-size:clamp(26px,4vw,38px);font-weight:900;letter-spacing:2px;text-shadow:0 2px 8px #000;transform:rotate(-8deg)}
+@media(max-width:650px){.adocao{padding:40px 6%}.pet-card>img,.foto-pet img{height:260px}}
